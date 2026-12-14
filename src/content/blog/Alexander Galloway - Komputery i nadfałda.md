@@ -70,7 +70,7 @@ Dodajmy teraz wyimki z tekstu *Posiadać ideę w kinie*, który wywodzi się z w
 
 >>Kontrola nie jest dyscypliną. Na przykład budując autostrady, nie zamyka się ludzi, lecz pomnaża środki kontroli. Nie twierdzę, że jest to wyłączny cel autostrad, ale że ludzie mogą jeździć w nieskończoność i „swobodnie”, nie znajdując się pod żadną formą ograniczenia, a mimo to pozostając pod całkowitą kontrolą. Oto nasza przyszłość.[^14]
 
-W alternatywnej transkrypcji tego samego wykładu Deleuze zamieścił kilka pośpiesznych uwag, w tym nawet o Minitelu, francuskiej sieci teletekstu sprzed Internetu. „Można to osiągnąć też zupełnie inaczej” – powiedział o grupowaniu się ludzi wokół układów wszechobecnej kontroli. „Ostatecznie można to osiągną za pośrednictwem Minitela. Wszystko, czego tylko zachcesz – tym, co zadziwiające, byłyby właśnie formy kontroli”[^15]
+W alternatywnej transkrypcji tego samego wykładu Deleuze zamieścił kilka pośpiesznych uwag, w tym nawet o Minitelu, francuskiej sieci teletekstu sprzed Internetu. „Można to osiągnąć też zupełnie inaczej” – powiedział o grupowaniu się ludzi wokół układów wszechobecnej kontroli. „Ostatecznie można to osiągnąć za pośrednictwem Minitela. Wszystko, czego tylko zachcesz – tym, co zadziwiające, byłyby właśnie formy kontroli”[^15]
 
 Zwróćmy uwagę, że francuskie słowo *contrôle* posiada nieco inne konotacje niż angielskie *control*. *Contrôle* oznacza kontrolę w sensie władzy nad ludźmi i rzeczami, ale odnosi się również do faktycznego sprawowania kontroli za pomocą konkretnych urządzeń monitorujących, takich jak bramki obrotowe na stacjach kolejowych, przejścia graniczne i punkty kontrolne. Pojęcie „kontroli paszportowej” oddaje w języku angielskim to głębsze znaczenie tego słowa. Kiedy więc Deleuze mówi o *les sociétés de contrôle*, ma na myśli tego rodzaju społeczeństwa lub, alternatywnie, te wyodrębnione miejsca w ramach całości społecznej, sprzyjające mobilności w ramach określonych restrykcji ruchu, gdzie otwory raczej pojawiają się, niż znikają, gdzie podmioty (a zresztą także przedmioty) są wyzwolone, o ile tylko przestrzegają szeregu nakazanych sposobów postępowania.
 
@@ -137,7 +137,7 @@ Ostateczna lekcja płynąca z *Postscriptum* nie tyle dotyczy podmiotu, czy nawe
 
 [^16]: Jak zauważa Frédéric Astier w swojej pracy doktorskiej pt. *La philosophie orale de Gilles Deleuze et son rôle dans l’élaboration de son œuvre écrite*, Deleuze wspomniał o nadfałdzie podczas seminariów poświęconych Foucaultowi, które odbyły się 18 i 25 marca 1986 roku. Dziękuję Adeline Gasnier za wskazanie mi tego faktu. Pod koniec sesji z 25 marca Deleuze powtarza niektóre z idei, które pojawią się ponownie w książce, precyzując, że nadfałda jest fałdą „sur le dehors” (nad zewnętrzem; fałdą, która włącza zewnętrze), co stanowi aluzję do foucaultowskiej koncepcji „myślenia zewnętrza”. W seminarium z 18 marca 1986 r. Deleuze wyraża się jeszcze dobitniej: historyczne przejście od Boga przez człowieka do nadczłowieka odpowiada bezpośrednio procesom rozfałdowania (Bóg), fałdowania (człowiek) i nadfałdowania (nadczłowiek).
 
-[^17]: G. Deleuze, *Foucault*, tł. X, s. 92, 93.
+[^17]: G. Deleuze, *Foucault*, tł. S. Hand, s. 92, 93.
 
 [^18]: Tamże, s. 130.
 
